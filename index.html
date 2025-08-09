@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Raksha Bandhan</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: radial-gradient(circle at center, #fff9f2, #ffe3b0, #ffcf80);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    /* Floating decorations */
+    .decoration {
+        position: absolute;
+        width: 50px;
+        animation: float 8s ease-in-out infinite;
+        opacity: 0.8;
+    }
+    .decoration:nth-child(1) { top: 5%; left: 10%; animation-delay: 0s; }
+    .decoration:nth-child(2) { top: 80%; left: 80%; animation-delay: 2s; }
+    .decoration:nth-child(3) { top: 20%; left: 85%; animation-delay: 4s; }
+    .decoration:nth-child(4) { top: 70%; left: 15%; animation-delay: 6s; }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px) rotate(10deg); }
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 25px;
+        padding: 35px 25px;
+        text-align: center;
+        max-width: 600px;
+        box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+        position: relative;
+        overflow: hidden;
+        animation: glowBorder 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glowBorder {
+        from { box-shadow: 0 0 15px gold, inset 0 0 5px gold; }
+        to { box-shadow: 0 0 30px gold, inset 0 0 15px gold; }
+    }
+
+    .card h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 3em;
+        color: #d35400;
+        margin-bottom: 20px;
+        text-shadow: 0 0 8px gold;
+        animation: fadeDown 1s ease forwards;
+    }
+
+    @keyframes fadeDown {
+        from { opacity: 0; transform: translateY(-30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .rakhi {
+        position: absolute;
+        width: 120px;
+        top: -60px;
+        left: calc(50% - 60px);
+        animation: rotate 8s linear infinite, glow 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes rotate {
+        from { transform: rotate(0deg);}
+        to { transform: rotate(360deg);}
+    }
+
+    @keyframes glow {
+        from { filter: drop-shadow(0 0 10px gold); }
+        to { filter: drop-shadow(0 0 25px gold); }
+    }
+
+    .photo-grid {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    .photo-container {
+        position: relative;
+        animation: zoomIn 1.2s ease;
+    }
+
+    @keyframes zoomIn {
+        from { transform: scale(0.8); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    .photo {
+        width: 160px;
+        height: 160px;
+        border-radius: 20px;
+        object-fit: cover;
+        border: 4px solid gold;
+        box-shadow: 0 0 20px rgba(255,215,0,0.6);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .photo:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 30px rgba(255,215,0,0.8);
+    }
+
+    .upload-btn {
+        display: inline-block;
+        background: linear-gradient(45deg, #ff9800, #e67e22);
+        color: white;
+        padding: 6px 12px;
+        border-radius: 15px;
+        cursor: pointer;
+        font-size: 0.85em;
+        margin-top: 6px;
+    }
+
+    .upload-btn:hover {
+        background: linear-gradient(45deg, #e67e22, #ff9800);
+    }
+
+    /* Celebration Button */
+    .celebrate-btn {
+        display: inline-block;
+        background: linear-gradient(90deg, #ff5e62, #ff9966);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 1em;
+        font-weight: 600;
+        margin-top: 20px;
+        border: none;
+        outline: none;
+        box-shadow: 0 0 15px rgba(255, 150, 100, 0.8);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .celebrate-btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 25px rgba(255, 150, 100, 1);
+    }
+
+    .card p {
+        color: #6d4c41;
+        font-size: 1.1em;
+        margin-top: 15px;
+        line-height: 1.6;
+    }
+
+    /* Confetti */
+    .confetti {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background-color: gold;
+        animation: fall 3s linear forwards;
+        border-radius: 50%;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(500px) rotate(360deg); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<!-- Floating decorations -->
+<img src="rak.webp" class="decoration">
+<img src="img1.jpg" class="decoration">
+<img src="img3.jpg" class="decoration">
+<img src="raksh.jpg" class="decoration">
+
+<div class="card">
+    <img src="rak.webp" alt="rakhi" class="rakhi">
+    <h1>🌸 Happy Raksha Bandhan 🌸</h1>
+
+    <div class="photo-grid">
+        <div class="photo-container">
+            <img src="img1.jpg" class="photo" id="preview1">
+            <br>
+            <label class="upload-btn">
+                Upload
+                <input type="file" accept="image/*" style="display:none" id="fileInput1">
+            </label>
+        </div>
+        <div class="photo-container">
+            <img src="raksh.jpg" class="photo" id="preview2">
+            <br>
+            <label class="upload-btn">
+                Upload
+                <input type="file" accept="image/*" style="display:none" id="fileInput2">
+            </label>
+        </div>
+        <div class="photo-container">
+            <img src="img3.jpg" class="photo" id="preview3">
+            <br>
+            <label class="upload-btn">
+                Upload
+                <input type="file" accept="image/*" style="display:none" id="fileInput3">
+            </label>
+        </div>
+    </div>
+
+    <p>Celebrating the eternal bond of love, trust, and care between brothers and sisters.<br>
+       May this Raksha Bandhan bring joy, happiness, and blessings to your family. 💛</p>
+
+    <button class="celebrate-btn" onclick="startCelebration()">🎉 Celebrate 🎉</button>
+</div>
+
+<script>
+    function handlePhotoUpload(inputId, previewId) {
+        document.getElementById(inputId).addEventListener('change', function(event){
+            const file = event.target.files[0];
+            if(file){
+                const reader = new FileReader();
+                reader.onload = function(e){
+                    document.getElementById(previewId).src = e.target.result;
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+    }
+    handlePhotoUpload('fileInput1', 'preview1');
+    handlePhotoUpload('fileInput2', 'preview2');
+    handlePhotoUpload('fileInput3', 'preview3');
+
+    function startCelebration() {
+        for (let i = 0; i < 50; i++) {
+            const confetti = document.createElement('div');
+            confetti.classList.add('confetti');
+            document.body.appendChild(confetti);
+            confetti.style.left = Math.random() * window.innerWidth + 'px';
+            confetti.style.top = '-10px';
+            confetti.style.backgroundColor = ['gold', 'orange', 'pink', 'red'][Math.floor(Math.random() * 4)];
+            confetti.style.animationDuration = (Math.random() * 2 + 2) + 's';
+            confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+            setTimeout(() => { confetti.remove(); }, 3000);
+        }
+    }
+</script>
+
+</body>
+</html>
